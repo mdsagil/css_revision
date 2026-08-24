@@ -1,7 +1,12 @@
+/* this is css*/
 h1 {
     color: red;
 }
 
 p {
     color: brown;
+}
+/* it work for universal  */
+* {
+    color: aqua;
 }
