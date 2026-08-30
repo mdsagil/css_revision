@@ -9,4 +9,5 @@ p {
 /* it work for universal  */
 * {
     color: aqua;
+    background-color: blue;
 }
