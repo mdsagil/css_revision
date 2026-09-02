@@ -1,0 +1,33 @@
+#box {
+    height: 100px;
+    width: 100px;
+    background-color: blanchedalmond;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-style: dashed;
+    text-decoration-color: rgb(169, 14, 14);
+}
+
+#link {
+    text-decoration: none;
+}
+
+#box1 {
+    background-color: aqua;
+    text-transform: uppercase;
+}
+
+#box2 {
+    background-color: rgb(128, 189, 66);
+    text-transform: lowercase;
+}
+
+#box3 {
+    background-color: rgb(127, 73, 132);
+    text-transform: capitalize;
+}
+
+#box4 {
+    background-color: rgb(210, 200, 93);
+    text-transform: none;
+}
