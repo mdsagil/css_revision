@@ -134,3 +134,8 @@ header {
     text-decoration: none;
     padding-bottom: 5px;
 }
+.copyright{
+    color: #94969f;
+    text-align: end;
+    padding: 15px;
+}
